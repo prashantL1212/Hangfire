@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("fireApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2bc1bacbde04c57019d70b7c1bf0503086e3c366")]
 [assembly: System.Reflection.AssemblyProductAttribute("fireApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("fireApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

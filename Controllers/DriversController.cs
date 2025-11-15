@@ -4,6 +4,8 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using Microsoft.Extensions.Logging;
+using Hangfire;
+using fireApp.Services;
 
 namespace fireApp.Controllers
 {
@@ -24,6 +26,8 @@ namespace fireApp.Controllers
         {
             if (ModelState.IsValid) {
                 drivers.Add(driver);
+
+                var jobId=BackgroundJob.Enqueue<IServiceManagement>(x=> x.SendEmail());
 
                 return CreatedAtAction("GetDriver", new { id = driver.Id }, driver);
             }
